@@ -1,1 +1,1 @@
-Welcome to the Dokdokdok wiki!
+#Welcome to the Dokdokdok wiki!
